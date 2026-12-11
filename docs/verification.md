@@ -19,3 +19,12 @@ rồi xác nhận dropdown "Phòng" chọn đúng phòng tương ứng.
 - Số lượng "lịch hôm nay".
 - Các màn điều hướng "Lịch của tôi" và "Tổng quan".
 - Dữ liệu người dùng tĩnh trong mockup.
+
+## Bằng chứng
+
+- [Mockup trước](../evidence/01-mockup-truoc.png)
+- [GET /api/rooms](../evidence/02-api-rooms.png)
+- [Danh sách sau sửa](../evidence/03-danh-sach-sau.png)
+- [Chọn Phòng Sen](../evidence/04-chon-phong-sen.png)
+- [Chọn Phòng Trúc](../evidence/05-chon-phong-truc.png)
+- [Chọn Phòng Mai](../evidence/06-chon-phong-mai.png)
